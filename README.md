@@ -5,8 +5,7 @@
 
 # 下載與使用
 
-前往 [Releases](https://github.com/forked0/FafalaDesktopPet/releases)，
-下載 `FafalaPet_V4.3.zip`，解壓縮後執行 `FafalaPet.exe`。
+下載 `zip檔`，解壓縮後執行 `FafalaPet.exe`。
 
 左鍵拖曳可移動桌寵，滾輪可調整大小。
 右鍵點桌寵，或點 Windows 通知區的法法菈頭像，即可開啟選單。
